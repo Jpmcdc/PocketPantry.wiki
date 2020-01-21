@@ -6,7 +6,7 @@ We'll work on the main pull for the app: the connectivity between recipes and in
 We will also have a small team starting to work on the scanning feature.
 
 ## Sprint 3
-We'll go full throttle in implementing scanning. This needs to be implemented by the end of this Sprint.
+We'll go full throttle in implementing scanning. This needs to be implemented by the end of this Sprint. With the progress done in Sprint 2, ideally, this can be done without delays.
 
 ## Sprint 4
-Major visual updates. Ideally, the app features will be already implemented and we can focus on making everything pretty and user friendly.
+Major visual updates. Ideally, the app features will be already implemented and we can focus on making everything pretty and user-friendly.
